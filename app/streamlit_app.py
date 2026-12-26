@@ -165,12 +165,40 @@ def load_restaurant_detail(restaurant_id: str, city: str) -> tuple[pd.DataFrame,
     """, [city])
 
     return weekly, camp, city_peers
+PARQUET_DIR = ROOT_DIR / "data" / "cloud_parquet"
+
+
+@st.cache_resource(show_spinner="Preparing database...")
+def ensure_db() -> bool:
+    if DB_PATH.exists() and DB_PATH.stat().st_size > 0:
+        return True
+    parquet_files = sorted(PARQUET_DIR.glob("*.parquet"))
+    if not parquet_files:
+        return False
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = DB_PATH.with_suffix(".duckdb.tmp")
+    if tmp_path.exists():
+        tmp_path.unlink()
+    con = duckdb.connect(str(tmp_path))
+    try:
+        con.execute("CREATE SCHEMA IF NOT EXISTS mart")
+        for pf in parquet_files:
+            safe_path = pf.as_posix().replace("'", "''")
+            con.execute(
+                f'CREATE OR REPLACE TABLE mart."{pf.stem}" AS '
+                f"SELECT * FROM read_parquet('{safe_path}')"
+            )
+    finally:
+        con.close()
+    tmp_path.replace(DB_PATH)
+    return True
 
 
 def main() -> None:
-    if not DB_PATH.exists():
-        st.error("Database not found at `data/tomato_ads.duckdb`. Run `python data/build_db.py` first.")
+        if not ensure_db():
+        st.error("Database not found at `data/tomato_ads.duckdb` and no Parquet files found in `data/cloud_parquet/`.")
         st.stop()
+
 
     inc = load_json(str(INC_PATH))
     w21 = load_json(str(W21_PATH))
