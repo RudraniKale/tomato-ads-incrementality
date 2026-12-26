@@ -1,0 +1,700 @@
+{
+  "headline": {
+    "total_spend_inr": 7774394.02,
+    "naive_roas_24h": 3.124,
+    "naive_roas_72h": 3.715,
+    "clean_city_did_iroas_w9_16": 0.576,
+    "clean_city_did_iroas_ci": [
+      0.005,
+      1.146
+    ],
+    "clean_city_did_inc_gmv_w9_16": 1097380.7,
+    "clean_city_did_inc_orders_w9_16": 2195.6,
+    "clean_city_did_inc_orders_ci": [
+      667.2,
+      3724.0
+    ],
+    "clean_city_did_p_cluster": 0.04799,
+    "clean_city_did_p_perm_126": 0.1032,
+    "clean_city_did_perm_rank": "5/126",
+    "full_26w_dose_iroas_all": 0.678,
+    "full_26w_dose_iroas_all_ci": [
+      0.198,
+      1.159
+    ],
+    "full_26w_dose_iroas_excl_kol21": 0.721,
+    "full_26w_dose_iroas_excl_kol21_ci": [
+      0.294,
+      1.149
+    ],
+    "pct_attributed_incremental_approx": 18.4,
+    "adopters_only_full_iroas": 0.699,
+    "adopters_only_full_ci": [
+      0.535,
+      0.863
+    ],
+    "adopters_only_clean_w16_iroas": 0.49,
+    "adopters_only_clean_w16_ci": [
+      0.269,
+      0.71
+    ],
+    "biased_all1080_rw_iroas": 1.001
+  },
+  "diagnostics": {
+    "selection_w1_8": [
+      {
+        "rollout_cohort": "early",
+        "ever_boost": 0,
+        "rating": 3.86,
+        "pre_orders": 201.06,
+        "pre_gmv": 117310.62
+      },
+      {
+        "rollout_cohort": "early",
+        "ever_boost": 1,
+        "rating": 4.18,
+        "pre_orders": 236.27,
+        "pre_gmv": 132744.18
+      },
+      {
+        "rollout_cohort": "late",
+        "ever_boost": 0,
+        "rating": 3.87,
+        "pre_orders": 189.92,
+        "pre_gmv": 105969.47
+      },
+      {
+        "rollout_cohort": "late",
+        "ever_boost": 1,
+        "rating": 4.21,
+        "pre_orders": 245.96,
+        "pre_gmv": 145386.07
+      }
+    ],
+    "late_boost_prelaunch_w9_16_index_jump_pct": 3.97,
+    "late_noboost_prelaunch_w9_16_index_jump_pct": -0.08,
+    "pre_trend_slope_gmv_per_wk": 437.52,
+    "pre_trend_slope_p": 0.2977,
+    "placebo_w5_gmv_per_city_day": 2159.61,
+    "placebo_w5_p": 0.4726,
+    "nonboost_spillover_gmv_per_rw": 147.41,
+    "nonboost_spillover_gmv_p": 0.2814,
+    "nonboost_spillover_orders_per_rw": 0.188,
+    "nonboost_spillover_orders_p": 0.352
+  },
+  "group_index_weekly": [
+    {
+      "week_num": 1,
+      "early_boost": 97.93,
+      "early_noboost": 99.41,
+      "late_boost": 99.09,
+      "late_noboost": 100.11
+    },
+    {
+      "week_num": 2,
+      "early_boost": 100.45,
+      "early_noboost": 99.52,
+      "late_boost": 99.29,
+      "late_noboost": 101.54
+    },
+    {
+      "week_num": 3,
+      "early_boost": 96.08,
+      "early_noboost": 101.49,
+      "late_boost": 102.15,
+      "late_noboost": 99.58
+    },
+    {
+      "week_num": 4,
+      "early_boost": 99.61,
+      "early_noboost": 99.38,
+      "late_boost": 96.96,
+      "late_noboost": 99.53
+    },
+    {
+      "week_num": 5,
+      "early_boost": 102.37,
+      "early_noboost": 100.74,
+      "late_boost": 100.51,
+      "late_noboost": 99.95
+    },
+    {
+      "week_num": 6,
+      "early_boost": 102.27,
+      "early_noboost": 99.9,
+      "late_boost": 101.02,
+      "late_noboost": 100.06
+    },
+    {
+      "week_num": 7,
+      "early_boost": 101.3,
+      "early_noboost": 99.48,
+      "late_boost": 100.57,
+      "late_noboost": 98.97
+    },
+    {
+      "week_num": 8,
+      "early_boost": 99.98,
+      "early_noboost": 100.08,
+      "late_boost": 100.41,
+      "late_noboost": 100.27
+    },
+    {
+      "week_num": 9,
+      "early_boost": 104.93,
+      "early_noboost": 102.3,
+      "late_boost": 103.16,
+      "late_noboost": 99.22
+    },
+    {
+      "week_num": 10,
+      "early_boost": 104.86,
+      "early_noboost": 99.39,
+      "late_boost": 104.38,
+      "late_noboost": 98.44
+    },
+    {
+      "week_num": 11,
+      "early_boost": 104.03,
+      "early_noboost": 100.41,
+      "late_boost": 104.51,
+      "late_noboost": 99.89
+    },
+    {
+      "week_num": 12,
+      "early_boost": 109.48,
+      "early_noboost": 101.2,
+      "late_boost": 102.64,
+      "late_noboost": 103.69
+    },
+    {
+      "week_num": 13,
+      "early_boost": 109.07,
+      "early_noboost": 101.97,
+      "late_boost": 104.77,
+      "late_noboost": 100.33
+    },
+    {
+      "week_num": 14,
+      "early_boost": 110.91,
+      "early_noboost": 101.66,
+      "late_boost": 103.21,
+      "late_noboost": 97.99
+    },
+    {
+      "week_num": 15,
+      "early_boost": 111.55,
+      "early_noboost": 97.83,
+      "late_boost": 106.03,
+      "late_noboost": 98.11
+    },
+    {
+      "week_num": 16,
+      "early_boost": 106.66,
+      "early_noboost": 100.38,
+      "late_boost": 103.09,
+      "late_noboost": 101.66
+    },
+    {
+      "week_num": 17,
+      "early_boost": 109.73,
+      "early_noboost": 98.79,
+      "late_boost": 104.91,
+      "late_noboost": 100.45
+    },
+    {
+      "week_num": 18,
+      "early_boost": 110.01,
+      "early_noboost": 100.9,
+      "late_boost": 108.62,
+      "late_noboost": 98.92
+    },
+    {
+      "week_num": 19,
+      "early_boost": 116.92,
+      "early_noboost": 106.24,
+      "late_boost": 115.35,
+      "late_noboost": 104.9
+    },
+    {
+      "week_num": 20,
+      "early_boost": 108.63,
+      "early_noboost": 99.24,
+      "late_boost": 112.93,
+      "late_noboost": 99.66
+    },
+    {
+      "week_num": 21,
+      "early_boost": 112.1,
+      "early_noboost": 99.28,
+      "late_boost": 114.32,
+      "late_noboost": 98.68
+    },
+    {
+      "week_num": 22,
+      "early_boost": 108.94,
+      "early_noboost": 100.37,
+      "late_boost": 111.21,
+      "late_noboost": 99.88
+    },
+    {
+      "week_num": 23,
+      "early_boost": 112.31,
+      "early_noboost": 99.36,
+      "late_boost": 112.29,
+      "late_noboost": 100.62
+    },
+    {
+      "week_num": 24,
+      "early_boost": 115.56,
+      "early_noboost": 102.18,
+      "late_boost": 110.33,
+      "late_noboost": 99.42
+    },
+    {
+      "week_num": 25,
+      "early_boost": 110.39,
+      "early_noboost": 97.97,
+      "late_boost": 112.64,
+      "late_noboost": 99.25
+    },
+    {
+      "week_num": 26,
+      "early_boost": 107.17,
+      "early_noboost": 95.93,
+      "late_boost": 112.99,
+      "late_noboost": 95.23
+    }
+  ],
+  "event_study": [
+    {
+      "rel_wk": -8,
+      "week_num": 1,
+      "coef": -1340.57,
+      "lo": -9807.69,
+      "hi": 7126.54,
+      "p": 0.7563
+    },
+    {
+      "rel_wk": -7,
+      "week_num": 2,
+      "coef": -729.76,
+      "lo": -11296.45,
+      "hi": 9836.93,
+      "p": 0.8923
+    },
+    {
+      "rel_wk": -6,
+      "week_num": 3,
+      "coef": -2882.65,
+      "lo": -13766.63,
+      "hi": 8001.33,
+      "p": 0.6037
+    },
+    {
+      "rel_wk": -5,
+      "week_num": 4,
+      "coef": 3774.95,
+      "lo": -13375.4,
+      "hi": 20925.3,
+      "p": 0.6662
+    },
+    {
+      "rel_wk": -4,
+      "week_num": 5,
+      "coef": 3832.64,
+      "lo": -8124.37,
+      "hi": 15789.65,
+      "p": 0.5298
+    },
+    {
+      "rel_wk": -3,
+      "week_num": 6,
+      "coef": 1599.99,
+      "lo": -16817.66,
+      "hi": 20017.64,
+      "p": 0.8648
+    },
+    {
+      "rel_wk": -2,
+      "week_num": 7,
+      "coef": 2021.72,
+      "lo": -10778.45,
+      "hi": 14821.89,
+      "p": 0.7569
+    },
+    {
+      "rel_wk": -1,
+      "week_num": 8,
+      "coef": 0.0,
+      "lo": 0.0,
+      "hi": 0.0,
+      "p": 1.0
+    },
+    {
+      "rel_wk": 0,
+      "week_num": 9,
+      "coef": 6984.33,
+      "lo": -8614.09,
+      "hi": 22582.75,
+      "p": 0.3802
+    },
+    {
+      "rel_wk": 1,
+      "week_num": 10,
+      "coef": 777.15,
+      "lo": -10368.39,
+      "hi": 11922.7,
+      "p": 0.8913
+    },
+    {
+      "rel_wk": 2,
+      "week_num": 11,
+      "coef": 825.92,
+      "lo": -10492.43,
+      "hi": 12144.27,
+      "p": 0.8863
+    },
+    {
+      "rel_wk": 3,
+      "week_num": 12,
+      "coef": 11770.41,
+      "lo": -5776.21,
+      "hi": 29317.03,
+      "p": 0.1886
+    },
+    {
+      "rel_wk": 4,
+      "week_num": 13,
+      "coef": 6679.3,
+      "lo": 298.45,
+      "hi": 13060.14,
+      "p": 0.0402
+    },
+    {
+      "rel_wk": 5,
+      "week_num": 14,
+      "coef": 12459.17,
+      "lo": -2323.29,
+      "hi": 27241.63,
+      "p": 0.0985
+    },
+    {
+      "rel_wk": 6,
+      "week_num": 15,
+      "coef": 3930.54,
+      "lo": -8396.85,
+      "hi": 16257.92,
+      "p": 0.532
+    },
+    {
+      "rel_wk": 7,
+      "week_num": 16,
+      "coef": 2243.95,
+      "lo": -8290.37,
+      "hi": 12778.27,
+      "p": 0.6763
+    }
+  ],
+  "synthetic_control": {
+    "weights": {
+      "Ahmedabad": 0.2071,
+      "Delhi": 0.2066,
+      "Jaipur": 0.1987,
+      "Kolkata": 0.1982,
+      "Mumbai": 0.1982
+    },
+    "pre_rmse_inr_per_city_wk": 15889.67,
+    "incr_gmv_w9_16_inr": 1004998.18,
+    "spend_w9_16_inr": 1905952.83,
+    "synth_iroas_w9_16": 0.5273,
+    "series": [
+      {
+        "week_num": 1,
+        "early_avg_gmv": 1821594.5,
+        "synth_gmv": 1833225.51,
+        "gap_gmv": -11631.01
+      },
+      {
+        "week_num": 2,
+        "early_avg_gmv": 1840982.5,
+        "synth_gmv": 1849544.7,
+        "gap_gmv": -8562.2
+      },
+      {
+        "week_num": 3,
+        "early_avg_gmv": 1831758.25,
+        "synth_gmv": 1855158.19,
+        "gap_gmv": -23399.94
+      },
+      {
+        "week_num": 4,
+        "early_avg_gmv": 1833353.5,
+        "synth_gmv": 1809501.49,
+        "gap_gmv": 23852.01
+      },
+      {
+        "week_num": 5,
+        "early_avg_gmv": 1868362.75,
+        "synth_gmv": 1845621.27,
+        "gap_gmv": 22741.48
+      },
+      {
+        "week_num": 6,
+        "early_avg_gmv": 1858289.75,
+        "synth_gmv": 1851207.42,
+        "gap_gmv": 7082.33
+      },
+      {
+        "week_num": 7,
+        "early_avg_gmv": 1846598.75,
+        "synth_gmv": 1835666.32,
+        "gap_gmv": 10932.43
+      },
+      {
+        "week_num": 8,
+        "early_avg_gmv": 1843836.0,
+        "synth_gmv": 1846652.55,
+        "gap_gmv": -2816.55
+      },
+      {
+        "week_num": 9,
+        "early_avg_gmv": 1904389.25,
+        "synth_gmv": 1860184.56,
+        "gap_gmv": 44204.69
+      },
+      {
+        "week_num": 10,
+        "early_avg_gmv": 1871134.75,
+        "synth_gmv": 1863251.91,
+        "gap_gmv": 7882.84
+      },
+      {
+        "week_num": 11,
+        "early_avg_gmv": 1876663.5,
+        "synth_gmv": 1878641.07,
+        "gap_gmv": -1977.57
+      },
+      {
+        "week_num": 12,
+        "early_avg_gmv": 1924586.75,
+        "synth_gmv": 1899293.61,
+        "gap_gmv": 25293.14
+      },
+      {
+        "week_num": 13,
+        "early_avg_gmv": 1930422.5,
+        "synth_gmv": 1885328.26,
+        "gap_gmv": 45094.24
+      },
+      {
+        "week_num": 14,
+        "early_avg_gmv": 1940056.5,
+        "synth_gmv": 1848392.78,
+        "gap_gmv": 91663.72
+      },
+      {
+        "week_num": 15,
+        "early_avg_gmv": 1901558.0,
+        "synth_gmv": 1874340.62,
+        "gap_gmv": 27217.38
+      },
+      {
+        "week_num": 16,
+        "early_avg_gmv": 1895223.5,
+        "synth_gmv": 1883352.41,
+        "gap_gmv": 11871.09
+      }
+    ]
+  },
+  "heterogeneity": {
+    "by_objective": {
+      "orders": {
+        "iroas": 0.666,
+        "ci": [
+          0.496,
+          0.836
+        ]
+      },
+      "visibility": {
+        "iroas": 0.813,
+        "ci": [
+          0.484,
+          1.142
+        ]
+      }
+    },
+    "by_rating": {
+      "lt_3_8": {
+        "iroas": 0.02,
+        "ci": [
+          -0.217,
+          0.258
+        ]
+      },
+      "3_8_to_4_2": {
+        "iroas": 0.635,
+        "ci": [
+          0.456,
+          0.814
+        ]
+      },
+      "gt_4_2": {
+        "iroas": 0.846,
+        "ci": [
+          0.589,
+          1.103
+        ]
+      }
+    },
+    "by_city": [
+      {
+        "city": "Jaipur",
+        "spend_inr": 771520.56,
+        "iroas": 2.491,
+        "lo": 1.125,
+        "hi": 3.858,
+        "p": 0.0004,
+        "naive_roas_24h": 3.826
+      },
+      {
+        "city": "Bengaluru",
+        "spend_inr": 1099277.52,
+        "iroas": 0.959,
+        "lo": 0.271,
+        "hi": 1.647,
+        "p": 0.0063,
+        "naive_roas_24h": 2.868
+      },
+      {
+        "city": "Hyderabad",
+        "spend_inr": 1038115.75,
+        "iroas": 0.829,
+        "lo": 0.322,
+        "hi": 1.336,
+        "p": 0.0013,
+        "naive_roas_24h": 3.218
+      },
+      {
+        "city": "Delhi",
+        "spend_inr": 665755.5,
+        "iroas": 0.765,
+        "lo": -0.233,
+        "hi": 1.764,
+        "p": 0.1331,
+        "naive_roas_24h": 3.457
+      },
+      {
+        "city": "Chennai",
+        "spend_inr": 1167182.98,
+        "iroas": 0.735,
+        "lo": 0.334,
+        "hi": 1.135,
+        "p": 0.0003,
+        "naive_roas_24h": 2.96
+      },
+      {
+        "city": "Kolkata",
+        "spend_inr": 541984.05,
+        "iroas": 0.521,
+        "lo": -0.021,
+        "hi": 1.063,
+        "p": 0.0596,
+        "naive_roas_24h": 2.893
+      },
+      {
+        "city": "Ahmedabad",
+        "spend_inr": 710704.49,
+        "iroas": 0.342,
+        "lo": -0.049,
+        "hi": 0.732,
+        "p": 0.0862,
+        "naive_roas_24h": 3.507
+      },
+      {
+        "city": "Mumbai",
+        "spend_inr": 732865.36,
+        "iroas": 0.3,
+        "lo": -0.496,
+        "hi": 1.096,
+        "p": 0.4606,
+        "naive_roas_24h": 2.837
+      },
+      {
+        "city": "Pune",
+        "spend_inr": 973942.91,
+        "iroas": 0.211,
+        "lo": -0.369,
+        "hi": 0.792,
+        "p": 0.4757,
+        "naive_roas_24h": 2.811
+      }
+    ],
+    "by_cuisine": [
+      {
+        "cuisine": "Pizza",
+        "spend_inr": 1022911.92,
+        "iroas": 1.123,
+        "lo": 0.447,
+        "hi": 1.798,
+        "p": 0.0011
+      },
+      {
+        "cuisine": "North Indian",
+        "spend_inr": 1079661.93,
+        "iroas": 0.89,
+        "lo": 0.572,
+        "hi": 1.208,
+        "p": 0.0
+      },
+      {
+        "cuisine": "Healthy",
+        "spend_inr": 1055085.2,
+        "iroas": 0.881,
+        "lo": 0.531,
+        "hi": 1.232,
+        "p": 0.0
+      },
+      {
+        "cuisine": "Chinese",
+        "spend_inr": 835479.41,
+        "iroas": 0.852,
+        "lo": 0.516,
+        "hi": 1.188,
+        "p": 0.0
+      },
+      {
+        "cuisine": "Biryani",
+        "spend_inr": 978805.79,
+        "iroas": 0.831,
+        "lo": 0.429,
+        "hi": 1.233,
+        "p": 0.0001
+      },
+      {
+        "cuisine": "South Indian",
+        "spend_inr": 713459.02,
+        "iroas": 0.532,
+        "lo": 0.234,
+        "hi": 0.829,
+        "p": 0.0005
+      },
+      {
+        "cuisine": "Desserts",
+        "spend_inr": 957122.26,
+        "iroas": 0.316,
+        "lo": 0.066,
+        "hi": 0.567,
+        "p": 0.0134
+      },
+      {
+        "cuisine": "Street Food",
+        "spend_inr": 1058823.59,
+        "iroas": 0.276,
+        "lo": 0.056,
+        "hi": 0.495,
+        "p": 0.0138
+      }
+    ]
+  }
+}

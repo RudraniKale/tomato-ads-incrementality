@@ -1,0 +1,676 @@
+{
+  "decomp_vs_w20": {
+    "baseline_gmv_inr": 1895020.0,
+    "week21_gmv_inr": 1498844.0,
+    "drop_inr": -396176.0,
+    "drop_pct": -20.91,
+    "factors": [
+      {
+        "factor": "Traffic (Sessions)",
+        "baseline": 19664.0,
+        "week_21": 19382.0,
+        "pct_change": -1.43,
+        "share_of_drop_pct": 6.2,
+        "attributed_inr": -24400.02
+      },
+      {
+        "factor": "Attempt CVR (Attempts / Sessions)",
+        "baseline": 0.17916,
+        "week_21": 0.179806,
+        "pct_change": 0.36,
+        "share_of_drop_pct": -1.5,
+        "attributed_inr": 6080.93
+      },
+      {
+        "factor": "Payment Success Rate",
+        "baseline": 0.984956,
+        "week_21": 0.81406,
+        "pct_change": -17.35,
+        "share_of_drop_pct": 81.3,
+        "attributed_inr": -321897.55
+      },
+      {
+        "factor": "Non-Cancel Rate",
+        "baseline": 0.963689,
+        "week_21": 0.953119,
+        "pct_change": -1.1,
+        "share_of_drop_pct": 4.7,
+        "attributed_inr": -18628.62
+      },
+      {
+        "factor": "Delivered AOV",
+        "baseline": 566.692584,
+        "week_21": 554.306213,
+        "pct_change": -2.19,
+        "share_of_drop_pct": 9.4,
+        "attributed_inr": -37330.74
+      }
+    ]
+  },
+  "decomp_vs_w17_w20_avg": {
+    "baseline_gmv_inr": 7417699.0,
+    "week21_gmv_inr": 1498844.0,
+    "drop_inr": -5918855.0,
+    "drop_pct": -79.79,
+    "factors": [
+      {
+        "factor": "Traffic (Sessions)",
+        "baseline": 77814.0,
+        "week_21": 19382.0,
+        "pct_change": -75.09,
+        "share_of_drop_pct": 86.9,
+        "attributed_inr": -5144572.03
+      },
+      {
+        "factor": "Attempt CVR (Attempts / Sessions)",
+        "baseline": 0.179222,
+        "week_21": 0.179806,
+        "pct_change": 0.33,
+        "share_of_drop_pct": -0.2,
+        "attributed_inr": 12035.83
+      },
+      {
+        "factor": "Payment Success Rate",
+        "baseline": 0.9853,
+        "week_21": 0.81406,
+        "pct_change": -17.38,
+        "share_of_drop_pct": 11.9,
+        "attributed_inr": -706603.06
+      },
+      {
+        "factor": "Non-Cancel Rate",
+        "baseline": 0.959464,
+        "week_21": 0.953119,
+        "pct_change": -0.66,
+        "share_of_drop_pct": 0.4,
+        "attributed_inr": -24557.07
+      },
+      {
+        "factor": "Delivered AOV",
+        "baseline": 562.628868,
+        "week_21": 554.306213,
+        "pct_change": -1.48,
+        "share_of_drop_pct": 0.9,
+        "attributed_inr": -55158.67
+      }
+    ]
+  },
+  "w21_segments": [
+    {
+      "platform": "android",
+      "app_version": "7.3.5",
+      "sessions": 2578.0,
+      "attempts": 471,
+      "delivered": 447,
+      "cancelled": 19,
+      "pay_fail": 5,
+      "gmv": 242034.0,
+      "pay_fail_rate": 0.0106,
+      "cancel_rate": 0.0403,
+      "deliv_cvr": 0.1734
+    },
+    {
+      "platform": "android",
+      "app_version": "7.4.0",
+      "sessions": 7606.0,
+      "attempts": 1374,
+      "delivered": 710,
+      "cancelled": 46,
+      "pay_fail": 618,
+      "gmv": 397428.0,
+      "pay_fail_rate": 0.4498,
+      "cancel_rate": 0.0335,
+      "deliv_cvr": 0.0933
+    },
+    {
+      "platform": "android",
+      "app_version": "7.4.1",
+      "sessions": 2032.0,
+      "attempts": 373,
+      "delivered": 349,
+      "cancelled": 18,
+      "pay_fail": 6,
+      "gmv": 202305.0,
+      "pay_fail_rate": 0.0161,
+      "cancel_rate": 0.0483,
+      "deliv_cvr": 0.1718
+    },
+    {
+      "platform": "ios",
+      "app_version": "7.3.4",
+      "sessions": 5725.0,
+      "attempts": 1011,
+      "delivered": 952,
+      "cancelled": 42,
+      "pay_fail": 17,
+      "gmv": 527252.0,
+      "pay_fail_rate": 0.0168,
+      "cancel_rate": 0.0415,
+      "deliv_cvr": 0.1663
+    },
+    {
+      "platform": "web",
+      "app_version": "web",
+      "sessions": 1441.0,
+      "attempts": 256,
+      "delivered": 246,
+      "cancelled": 8,
+      "pay_fail": 2,
+      "gmv": 129825.0,
+      "pay_fail_rate": 0.0078,
+      "cancel_rate": 0.0313,
+      "deliv_cvr": 0.1707
+    }
+  ],
+  "android_payment_mix_w21": [
+    {
+      "app_version": "7.3.5",
+      "payment_method": "COD",
+      "attempts": 48,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "app_version": "7.3.5",
+      "payment_method": "UPI",
+      "attempts": 323,
+      "pay_fail": 4,
+      "fail_rate": 0.0124
+    },
+    {
+      "app_version": "7.3.5",
+      "payment_method": "card",
+      "attempts": 66,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "app_version": "7.3.5",
+      "payment_method": "wallet",
+      "attempts": 34,
+      "pay_fail": 1,
+      "fail_rate": 0.0294
+    },
+    {
+      "app_version": "7.4.0",
+      "payment_method": "COD",
+      "attempts": 167,
+      "pay_fail": 7,
+      "fail_rate": 0.0419
+    },
+    {
+      "app_version": "7.4.0",
+      "payment_method": "UPI",
+      "attempts": 940,
+      "pay_fail": 606,
+      "fail_rate": 0.6447
+    },
+    {
+      "app_version": "7.4.0",
+      "payment_method": "card",
+      "attempts": 162,
+      "pay_fail": 4,
+      "fail_rate": 0.0247
+    },
+    {
+      "app_version": "7.4.0",
+      "payment_method": "wallet",
+      "attempts": 105,
+      "pay_fail": 1,
+      "fail_rate": 0.0095
+    },
+    {
+      "app_version": "7.4.1",
+      "payment_method": "COD",
+      "attempts": 37,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "app_version": "7.4.1",
+      "payment_method": "UPI",
+      "attempts": 260,
+      "pay_fail": 5,
+      "fail_rate": 0.0192
+    },
+    {
+      "app_version": "7.4.1",
+      "payment_method": "card",
+      "attempts": 40,
+      "pay_fail": 1,
+      "fail_rate": 0.025
+    },
+    {
+      "app_version": "7.4.1",
+      "payment_method": "wallet",
+      "attempts": 36,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    }
+  ],
+  "daily_kolkata_aug22_sep01": [
+    {
+      "date": "2026-08-22",
+      "rain_mm": 4.9,
+      "app_version": "7.3.4",
+      "attempts": 189,
+      "pay_fail": 2,
+      "fail_rate": 0.0106
+    },
+    {
+      "date": "2026-08-22",
+      "rain_mm": 4.9,
+      "app_version": "7.3.5",
+      "attempts": 381,
+      "pay_fail": 5,
+      "fail_rate": 0.0131
+    },
+    {
+      "date": "2026-08-22",
+      "rain_mm": 4.9,
+      "app_version": "web",
+      "attempts": 62,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-23",
+      "rain_mm": 19.3,
+      "app_version": "7.3.4",
+      "attempts": 177,
+      "pay_fail": 2,
+      "fail_rate": 0.0113
+    },
+    {
+      "date": "2026-08-23",
+      "rain_mm": 19.3,
+      "app_version": "7.3.5",
+      "attempts": 383,
+      "pay_fail": 4,
+      "fail_rate": 0.0104
+    },
+    {
+      "date": "2026-08-23",
+      "rain_mm": 19.3,
+      "app_version": "web",
+      "attempts": 50,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-24",
+      "rain_mm": 32.5,
+      "app_version": "7.3.4",
+      "attempts": 138,
+      "pay_fail": 2,
+      "fail_rate": 0.0145
+    },
+    {
+      "date": "2026-08-24",
+      "rain_mm": 32.5,
+      "app_version": "7.3.5",
+      "attempts": 203,
+      "pay_fail": 3,
+      "fail_rate": 0.0148
+    },
+    {
+      "date": "2026-08-24",
+      "rain_mm": 32.5,
+      "app_version": "7.4.0",
+      "attempts": 86,
+      "pay_fail": 38,
+      "fail_rate": 0.4419
+    },
+    {
+      "date": "2026-08-24",
+      "rain_mm": 32.5,
+      "app_version": "web",
+      "attempts": 35,
+      "pay_fail": 1,
+      "fail_rate": 0.0286
+    },
+    {
+      "date": "2026-08-25",
+      "rain_mm": 44.6,
+      "app_version": "7.3.4",
+      "attempts": 115,
+      "pay_fail": 5,
+      "fail_rate": 0.0435
+    },
+    {
+      "date": "2026-08-25",
+      "rain_mm": 44.6,
+      "app_version": "7.3.5",
+      "attempts": 86,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-25",
+      "rain_mm": 44.6,
+      "app_version": "7.4.0",
+      "attempts": 186,
+      "pay_fail": 94,
+      "fail_rate": 0.5054
+    },
+    {
+      "date": "2026-08-25",
+      "rain_mm": 44.6,
+      "app_version": "web",
+      "attempts": 29,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-26",
+      "rain_mm": 26.6,
+      "app_version": "7.3.4",
+      "attempts": 124,
+      "pay_fail": 2,
+      "fail_rate": 0.0161
+    },
+    {
+      "date": "2026-08-26",
+      "rain_mm": 26.6,
+      "app_version": "7.3.5",
+      "attempts": 34,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-26",
+      "rain_mm": 26.6,
+      "app_version": "7.4.0",
+      "attempts": 239,
+      "pay_fail": 97,
+      "fail_rate": 0.4059
+    },
+    {
+      "date": "2026-08-26",
+      "rain_mm": 26.6,
+      "app_version": "web",
+      "attempts": 29,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-27",
+      "rain_mm": 29.2,
+      "app_version": "7.3.4",
+      "attempts": 141,
+      "pay_fail": 1,
+      "fail_rate": 0.0071
+    },
+    {
+      "date": "2026-08-27",
+      "rain_mm": 29.2,
+      "app_version": "7.3.5",
+      "attempts": 48,
+      "pay_fail": 1,
+      "fail_rate": 0.0208
+    },
+    {
+      "date": "2026-08-27",
+      "rain_mm": 29.2,
+      "app_version": "7.4.0",
+      "attempts": 270,
+      "pay_fail": 123,
+      "fail_rate": 0.4556
+    },
+    {
+      "date": "2026-08-27",
+      "rain_mm": 29.2,
+      "app_version": "web",
+      "attempts": 33,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-28",
+      "rain_mm": 28.5,
+      "app_version": "7.3.4",
+      "attempts": 164,
+      "pay_fail": 1,
+      "fail_rate": 0.0061
+    },
+    {
+      "date": "2026-08-28",
+      "rain_mm": 28.5,
+      "app_version": "7.3.5",
+      "attempts": 50,
+      "pay_fail": 1,
+      "fail_rate": 0.02
+    },
+    {
+      "date": "2026-08-28",
+      "rain_mm": 28.5,
+      "app_version": "7.4.0",
+      "attempts": 266,
+      "pay_fail": 121,
+      "fail_rate": 0.4549
+    },
+    {
+      "date": "2026-08-28",
+      "rain_mm": 28.5,
+      "app_version": "web",
+      "attempts": 39,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-29",
+      "rain_mm": 50.2,
+      "app_version": "7.3.4",
+      "attempts": 171,
+      "pay_fail": 3,
+      "fail_rate": 0.0175
+    },
+    {
+      "date": "2026-08-29",
+      "rain_mm": 50.2,
+      "app_version": "7.3.5",
+      "attempts": 50,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-29",
+      "rain_mm": 50.2,
+      "app_version": "7.4.0",
+      "attempts": 327,
+      "pay_fail": 145,
+      "fail_rate": 0.4434
+    },
+    {
+      "date": "2026-08-29",
+      "rain_mm": 50.2,
+      "app_version": "web",
+      "attempts": 37,
+      "pay_fail": 1,
+      "fail_rate": 0.027
+    },
+    {
+      "date": "2026-08-30",
+      "rain_mm": 29.1,
+      "app_version": "7.3.4",
+      "attempts": 158,
+      "pay_fail": 3,
+      "fail_rate": 0.019
+    },
+    {
+      "date": "2026-08-30",
+      "rain_mm": 29.1,
+      "app_version": "7.4.1",
+      "attempts": 373,
+      "pay_fail": 6,
+      "fail_rate": 0.0161
+    },
+    {
+      "date": "2026-08-30",
+      "rain_mm": 29.1,
+      "app_version": "web",
+      "attempts": 54,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-08-31",
+      "rain_mm": 13.4,
+      "app_version": "7.3.4",
+      "attempts": 122,
+      "pay_fail": 1,
+      "fail_rate": 0.0082
+    },
+    {
+      "date": "2026-08-31",
+      "rain_mm": 13.4,
+      "app_version": "7.3.5",
+      "attempts": 275,
+      "pay_fail": 4,
+      "fail_rate": 0.0145
+    },
+    {
+      "date": "2026-08-31",
+      "rain_mm": 13.4,
+      "app_version": "web",
+      "attempts": 29,
+      "pay_fail": 0,
+      "fail_rate": 0.0
+    },
+    {
+      "date": "2026-09-01",
+      "rain_mm": 12.8,
+      "app_version": "7.3.4",
+      "attempts": 130,
+      "pay_fail": 1,
+      "fail_rate": 0.0077
+    },
+    {
+      "date": "2026-09-01",
+      "rain_mm": 12.8,
+      "app_version": "7.3.5",
+      "attempts": 262,
+      "pay_fail": 5,
+      "fail_rate": 0.0191
+    },
+    {
+      "date": "2026-09-01",
+      "rain_mm": 12.8,
+      "app_version": "web",
+      "attempts": 32,
+      "pay_fail": 1,
+      "fail_rate": 0.0313
+    }
+  ],
+  "city_wow_w20_w21": [
+    {
+      "city": "Kolkata",
+      "w20_gmv": 1895020.0,
+      "w21_gmv": 1498844.0,
+      "wow_diff_inr": -396176.0,
+      "wow_pct": -20.91
+    },
+    {
+      "city": "Bengaluru",
+      "w20_gmv": 1940365.0,
+      "w21_gmv": 1866430.0,
+      "wow_diff_inr": -73935.0,
+      "wow_pct": -3.81
+    },
+    {
+      "city": "Hyderabad",
+      "w20_gmv": 1747256.0,
+      "w21_gmv": 1718726.0,
+      "wow_diff_inr": -28530.0,
+      "wow_pct": -1.63
+    },
+    {
+      "city": "Chennai",
+      "w20_gmv": 1966286.0,
+      "w21_gmv": 1967296.0,
+      "wow_diff_inr": 1010.0,
+      "wow_pct": 0.05
+    },
+    {
+      "city": "Delhi",
+      "w20_gmv": 1968016.0,
+      "w21_gmv": 2041622.0,
+      "wow_diff_inr": 73606.0,
+      "wow_pct": 3.74
+    },
+    {
+      "city": "Ahmedabad",
+      "w20_gmv": 1964706.0,
+      "w21_gmv": 2043020.0,
+      "wow_diff_inr": 78314.0,
+      "wow_pct": 3.99
+    },
+    {
+      "city": "Jaipur",
+      "w20_gmv": 2172684.0,
+      "w21_gmv": 2268173.0,
+      "wow_diff_inr": 95489.0,
+      "wow_pct": 4.39
+    },
+    {
+      "city": "Mumbai",
+      "w20_gmv": 1663036.0,
+      "w21_gmv": 1825199.0,
+      "wow_diff_inr": 162163.0,
+      "wow_pct": 9.75
+    },
+    {
+      "city": "Pune",
+      "w20_gmv": 1932017.0,
+      "w21_gmv": 2134812.0,
+      "wow_diff_inr": 202795.0,
+      "wow_pct": 10.5
+    }
+  ],
+  "festivals_in_w21": [
+    {
+      "city": "Ahmedabad",
+      "date": "2026-08-28",
+      "festival_name": "Raksha Bandhan",
+      "rain_mm": 10.9
+    },
+    {
+      "city": "Delhi",
+      "date": "2026-08-28",
+      "festival_name": "Raksha Bandhan",
+      "rain_mm": 15.0
+    },
+    {
+      "city": "Jaipur",
+      "date": "2026-08-28",
+      "festival_name": "Raksha Bandhan",
+      "rain_mm": 0.0
+    },
+    {
+      "city": "Mumbai",
+      "date": "2026-08-28",
+      "festival_name": "Raksha Bandhan",
+      "rain_mm": 0.0
+    },
+    {
+      "city": "Pune",
+      "date": "2026-08-28",
+      "festival_name": "Raksha Bandhan",
+      "rain_mm": 14.2
+    }
+  ],
+  "sizing": {
+    "android_740_attempts": 1374,
+    "android_740_pay_failed": 618,
+    "android_740_fail_rate": 0.4498,
+    "kolkata_w21_other_versions_fail_rate": 0.0142,
+    "kolkata_w17_20_baseline_fail_rate": 0.0147,
+    "other_cities_heavy_rain_fail_rate": 0.0145,
+    "excess_failed_orders": 597.8,
+    "est_lost_delivered_orders": 573.6,
+    "est_lost_gmv_inr": 322707.32,
+    "share_of_wow_drop_pct": 81.5,
+    "share_of_w17_20_drop_pct": 5.5,
+    "unexplained_residual_vs_w20_inr": -73468.68
+  }
+}
