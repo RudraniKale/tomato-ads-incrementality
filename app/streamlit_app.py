@@ -195,13 +195,13 @@ def ensure_db() -> bool:
 
 
 def main() -> None:
-        if not ensure_db():
+    if not ensure_db():
         st.error("Database not found at `data/tomato_ads.duckdb` and no Parquet files found in `data/cloud_parquet/`.")
         st.stop()
 
-
     inc = load_json(str(INC_PATH))
     w21 = load_json(str(W21_PATH))
+
 
     st.title("🍅 Tomato Boost Ads — Incrementality & Analytics")
     st.caption("6 April – 4 October 2026 · 9 cities · ~1.6M rows · Staggered rollout (Early: Jun 1 | Late: Jul 27)")
